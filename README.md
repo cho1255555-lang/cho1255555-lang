@@ -1,5 +1,3 @@
-# 차상윤
-
 ## Skills
 - **HDL**: Verilog, SystemVerilog
 - **Verification Methodology**: UVM
